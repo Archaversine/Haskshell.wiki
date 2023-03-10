@@ -16,4 +16,4 @@ Takes in no parameters, returns an IO String where its value is the current work
 ```
 
 ## Similar Commands
-[pwdstr :: IO ()](https://github.com/Archaversine/Haskshell/wiki/pwd-::-IO-()) - Print current working directory.
+[pwd :: IO ()](https://github.com/Archaversine/Haskshell/wiki/pwd-::-IO-()) - Print current working directory.
