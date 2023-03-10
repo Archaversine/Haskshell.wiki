@@ -6,7 +6,15 @@ Searches a list of strings for specified matching infix and prints the results t
 
 The function takes in two arguments, one of type `String` that is the infix to search for, and a list of strings to search through. The function returns nothing and prints the results to the terminal via `putStrLn`.
 
-## Example
+## Examples
+
+```
+ λ grep "hi" ["this", "that", "hi", "thin"]
+this
+hi
+thin
+```
+
 
 ```
  λ ls
